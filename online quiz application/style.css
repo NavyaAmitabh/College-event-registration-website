@@ -1,6 +1,9 @@
+
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
+    color:rgb(224, 107, 103);
+    background-color: rgb(241, 241, 132);
 }
 
 label {
