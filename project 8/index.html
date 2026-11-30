@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Block -->
+    <table width="100%" border="0" style="border-collapse: collapse;">
+        <tr>
+            <td align="left" valign="middle">
+                <span style="font-size: 20px;">📚</span>
+                <span style="font-size: 24px; font-weight: bold; color: rgb(228, 145, 20); margin-left: 10px;">BookStore Portal</span>
+            </td>
+            <td align="right" valign="middle">
+                <nav>
+                    <a href="#catalog">CATALOG</a> &nbsp;|&nbsp;
+                    <a href="#cart">CART & SUMMARY</a>
+                </nav>
+            </td>
+        </tr>
+    </table>
+    <hr>
+    <br>
+
+    <!-- Catalog Section -->
+    <section id="catalog">
+        <h2>Book Catalog</h2>
+        
+        <!-- Search and Filter Controls -->
+        <div>
+            <label for="search-input"><b>Search Book:</b></label>
+            <input type="text" id="search-input" placeholder="Type title or author..." oninput="filterBooks()">
+            &nbsp;&nbsp;
+            <label for="category-select"><b>Category:</b></label>
+            <select id="category-select" onchange="filterBooks()">
+                <option value="All">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Fiction">Fiction</option>
+                <option value="Science">Science</option>
+            </select>
+        </div>
+
+        <br>
+
+        <center>
+            <table border="1" class="book-table">
+                <thead>
+                    <tr>
+                        <th>BOOK TITLE</th>
+                        <th>AUTHOR</th>
+                        <th>CATEGORY</th>
+                        <th>PRICE</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+                <tbody id="book-list">
+                    <!-- Dynamic rows will be inserted here -->
+                </tbody>
+            </table>
+        </center>
+    </section>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- Cart / Order Summary Section -->
+    <section id="cart">
+        <h2>Shopping Cart & Summary</h2>
+        <center>
+            <ul id="cart-list">
+                <li>Your cart is empty.</li>
+            </ul>
+        </center>
+        <h3>Total Price: ₹<span id="cart-total">0.00</span></h3>
+        <button type="button" onclick="checkoutCart()">Checkout</button>
+        <p id="checkout-msg" style="font-weight: bold; margin-top: 10px;"></p>
+    </section>
+
+    <br><br>
+
+    <script src="script.js"></script>
+</body>
+</html>

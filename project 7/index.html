@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Food Ordering Menu</h2>
+
+    <!-- Menu Section -->
+    <h3>Menu</h3>
+    <div id="menu-list"></div>
+
+    <hr>
+
+    <!-- Cart / Order Summary Section -->
+    <h3>Order Summary</h3>
+    <ul id="cart-list"></ul>
+    <p><strong>Total: ₹<span id="cart-total">0.00</span></strong></p>
+    <button onclick="checkout()">Checkout</button>
+    <p id="checkout-msg"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    
+    <!-- Embedded Stylesheet Core -->
+    <style>
+        body {
+            background-color: #F5F5DC;
+            text-align: center;
+        }
+
+        /* Color definitions for major headings */
+        h2 {
+            color: rgb(228, 145, 20);
+        }
+
+        h3 {
+            color: rgb(150, 80, 20);
+        }
+
+        /* Base navigation link presentation colors */
+        nav a {
+            color: rgb(228, 145, 20);
+            text-decoration: none;
+        }
+
+        /* Task 2: Font becomes bold on hover, text is underlined */
+        nav a:hover {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* Table styling rules matching the baseline code level */
+        .projects-table {
+            border-color: rgb(228, 145, 20);
+            width: 80%;
+        }
+
+        th {
+            color: rgb(228, 145, 20);
+            background-color: #ffffff;
+        }
+
+        td {
+            color: #4a4a4a;
+        }
+
+        /* Centers the skill block content container safely without collapsing image width dimensions */
+        #skills {
+            text-align: center;
+        }
+
+        /* Basic structural list adjustments to look clean centered */
+        ul {
+            display: inline-block;
+            text-align: left;
+            color: #4a4a4a;
+            padding-left: 20px;
+        }
+
+        /* Forces image indicators to preserve proper width and align uniformly next to text strings */
+        ul img {
+            width: 20px !important;
+            height: 20px !important;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Task 1 & Task 8: Header block structured using a basic table layout to align items left and right side-by-side -->
+    <table width="100%" border="0" style="border-collapse: collapse;">
+        <tr>
+            <!-- Left Column: Home Icon and Name Title -->
+            <td align="left" valign="middle">
+                <span id="home-icon" style="font-size: 20px;">🏠</span>
+                <span id="name-style" style="font-size: 24px; font-weight: bold; color: rgb(228, 145, 20); margin-left: 10px;">Navya Amitabh</span>
+            </td>
+            <!-- Right Column: Navigation Links aligned horizontally next to it -->
+            <td align="right" valign="middle">
+                <nav>
+                    <a href="#about">ABOUT</a> &nbsp;|&nbsp;
+                    <a href="#projects">PROJECT DETAILS</a> &nbsp;|&nbsp;
+                    <a href="#skills">SKILLS</a> &nbsp;|&nbsp;
+                    <a href="#recommendations">RECOMMENDATIONS</a>
+                </nav>
+            </td>
+        </tr>
+    </table>
+    <hr>
+
+    <br>
+
+    <!-- Task 3: About Me section with unique profile image, name & summary profile text -->
+    <section id="about">
+        <h2>About Me</h2>
+        <center>
+            <img src="2x2in.jpg"  height="100" width="100" alt="Profile Image">
+        </center>
+        <h3>Name: Navya Amitabh </h3>
+        <p>Summary Profile: I am an aspiring web developer focused on building clean and functional frontend interfaces. Passionate about learning new technologies and engineering structural code solutions. 
+            I am familiar with basics of  programming languages such as C++ and java and  have a keen interest towards problem solving and finding unique solutions to problems.
+        </p>
+    </section>
+    <br>
+
+    <!-- Task 4: Skills section containing real img source links explicitly prefixed with secure https:// protocols -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+           <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd3Mb1QQPu8i004pxdEpFqPokOWgj5hI3uQUXuuIjlxw&s=10" width="16" height="16" alt="Icon"> HTML5 Basics </li>
+                <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYKdPUVc81aC13AcFvnFOP3TqVWZBca30MlkFBZROmHw&s=10"> CSS Basics </li>
+                <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdF9UfvS8JNAPNxkfCU8crRRTZqQn73UgM4hdJbrSG6g&s" width="16" height="16" alt="Icon"> JavaScript Logic </li>
+                <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCebJEVAoS4YiNqMYi9HHXPH054uyYVJPMrvgoPv9pqg&s=10"width="16" height="16" alt="Icon"> Programmming languages such as C++ and java</li>
+                <li><img src="data:image/png;base64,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" width="16" height="16" alt="Icon"> Version Control Git </li>
+         
+        </ul>
+    </section>
+
+    <br>
+
+   <section id="projects">
+        <h2>Project Details</h2>
+        <center>
+            <table border="1" class="projects-table">
+                <thead>
+                    <tr>
+                        <th>PROJECT NAME</th>
+                        <th>TECHNOLOGY USED</th>
+                        <th>DESCRIPTION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><b>Personal Portfolio Website</b></td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>A clean, multi-file personal website showcasing my skills, details of recent projects, and an interactive visitor recommendation log.</td>
+                    </tr>
+                    <tr>
+                        <td><b>A MCQ based quiz </b></td>
+                        <td>Java and Git</td>
+                        <td>An interactive quiz with MCQ s and replay functionality and point sysytem </td></tr>
+                    <tr>
+                        <td><b>College website</b></td>
+                        <td>HTML5 ,CSS ,JavaScript</td>
+                        <td> A college website displaying clean , systematic and conise information about a demo college such courses  offered and  fee structure and also an interactive college application <form action=""></form> </td></tr>
+                </tbody>
+            </table>
+        </center>
+    </section>
+    <br>
+
+   <section id="recommendations">
+        <h2>Recommendations</h2>
+        <center>
+            <ul id="recommendations-list">
+                <li>"Navya displays exceptional logic skills and an excellent structural working style." - Mentor</li>
+                <li>"Delivered the project milestones perfectly on time with clean basic styling layout mechanics." Instructor</li>
+                <li>"Highly organized approach toward solving complex programming problems."</li>
+            </ul>
+        </center>
+    </section>
+    <br>
+
+    
+    <center>
+        <h2>Provide a New Recommendation</h2>
+        <label for="newRecInput"><b>Write your testimonial reference note below:</b></label><br><br>
+        <textarea id="newRecInput" rows="4" cols="40" placeholder="Type recommendation details..."></textarea>
+        <br><br>
+        
+        <!-- Changed to type="button" to prevent native form refresh loops completely -->
+        <input type="button" value="Submit Recommendation" onclick="addRecommendationProcess()">
+    </center>
+
+    <br><br>
+
+    <!-- Interactive Execution Logic Engine Block -->
+    <script>
+        function addRecommendationProcess() {
+            var recommendationBox = document.getElementById("newRecInput");
+            
+            if (!recommendationBox) {
+                alert("Error: Input box component could not be found.");
+                return;
+            }
+
+            var textValue = recommendationBox.value;
+
+            if (textValue == "") {
+                alert("Please type a message before submitting.");
+                return;
+            }
+
+            // Task 9: Pop-up appears showing the precise required confirmation message text
+            alert("Thank you for submitting a recommendation!");
+
+            // Task 7: Appends the text element value directly to the existing list framework
+            var targetList = document.getElementById("recommendations-list");
+            if (targetList) {
+                var newEntry = document.createElement("li");
+                newEntry.innerHTML = "\"" + textValue + "\" - Guest";
+                targetList.appendChild(newEntry);
+            }
+
+            // Clean the box value
+            recommendationBox.value = "";
+        }
+    </script>
+</body>
+</html>

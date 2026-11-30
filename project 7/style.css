@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f2eb; /* Soft beige background */
+    color: #333; /* Default text color */
+    line-height: 1.5;
+}
+
+h2, h3 {
+    color: #222;
+    margin-bottom: 5px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+.menu-item {
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+button {
+    padding: 4px 8px;
+    margin-left: 5px;
+    margin-right: 5px;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Expense Calculator</h2>
+
+    <!-- Budget Input -->
+    <div>
+        <label for="budget">Total Budget:</label>
+        <input type="number" id="budget" value="1000">
+    </div>
+
+    <hr>
+
+    <!-- Add Expense Form -->
+    <h3>Add Expense</h3>
+    <form id="expense-form" onsubmit="addExpense(event)">
+        <label for="expense-name">Expense Name:</label>
+        <input type="text" id="expense-name" placeholder="e.g. Lunch" required>
+
+        <label for="expense-amount">Amount:</label>
+        <input type="number" id="expense-amount" placeholder="e.g. 50" required>
+
+        <label for="expense-category">Category:</label>
+        <select id="expense-category" required>
+            <option value="">-- Choose Category --</option>
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button type="submit">Add Expense</button>
+    </form>
+
+    <hr>
+
+    <!-- Summary -->
+    <h3>Summary</h3>
+    <p>Total Expenses: $<span id="total-expenses">0</span></p>
+    <p>Remaining Budget: $<span id="remaining-budget">1000</span></p>
+
+    <hr>
+
+    <!-- Expense List -->
+    <h3>Expense List</h3>
+    <ul id="expense-list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

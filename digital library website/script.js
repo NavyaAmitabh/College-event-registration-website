@@ -12,7 +12,6 @@ const resourceList = document.getElementById("resource-list");
 const searchBox = document.getElementById("search-box");
 const subjectSelect = document.getElementById("subject-select");
 
-// Render resources on the page
 function renderResources(items) {
     resourceList.innerHTML = "";
 
@@ -28,7 +27,6 @@ function renderResources(items) {
     });
 }
 
-// Filter and search logic
 function filterResources() {
     const searchTerm = searchBox.value.toLowerCase();
     const selectedSubject = subjectSelect.value;
@@ -42,5 +40,4 @@ function filterResources() {
     renderResources(filtered);
 }
 
-// Initial render
 renderResources(resources);

@@ -1,0 +1,55 @@
+body {
+    background-color: #F5F5DC;
+    text-align: center;
+}
+
+
+h2 {
+    color: rgb(228, 145, 20);
+}
+
+h3 {
+    color: rgb(150, 80, 20);
+}
+
+nav a {
+    color: rgb(228, 145, 20);
+    text-decoration: none;
+}
+nav a:hover {
+    font-weight: bold;
+    text-decoration: underline;
+}
+.projects-table {
+    border-color: rgb(228, 145, 20);
+    width: 80%;
+}
+
+th {
+    color: rgb(228, 145, 20);
+    background-color: #ffffff;
+}
+
+td {
+    color: #4a4a4a;
+}
+
+/* Centers the skill block content container safely without collapsing image width dimensions */
+#skills {
+    text-align: center;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+    color: #4a4a4a;
+    padding-left: 20px;
+}
+
+/* Forces image indicators to preserve proper width and align uniformly next to text strings */
+ul img {
+    width: 20px !important;
+    height: 20px !important;
+    vertical-align: middle;
+    margin-right: 8px;
+}
